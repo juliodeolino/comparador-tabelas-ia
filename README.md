@@ -35,13 +35,13 @@ Aplicação em Python com Streamlit para comparar tabelas de preços em PDF de d
 2. Instale as dependências:
 
 ```bash
-pip install streamlit pandas rapidfuzz google-genai python-dotenv pydantic openpyxl
+pip install -r requirements.txt
 ```
 
 3. Crie um arquivo `.env` na raiz do projeto com sua chave da API:
 
 ```env
-GOOGLE_API_KEY=sua_chave_aqui
+GEMINI_API_KEY=sua_chave_aqui
 ```
 
 ## Como executar
